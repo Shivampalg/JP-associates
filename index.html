@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>JP Associates</title>
 <meta name="description" content="2BHK and 3BHK flats in Ranaji Enclave, New Delhi. Watch the video tours and plan a visit with JP Associates. Call 84700 23129.">
-<link rel="icon" type="image/png" href="media/logo.png">
-<meta name="theme-color" content="#10214a">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="JP Associates">
 <meta property="og:description" content="2BHK and 3BHK flats in Ranaji Enclave, New Delhi. Watch the video tours and plan a visit.">
+<link rel="icon" type="image/png" href="media/logo.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500..800&family=Outfit:wght@400..700&display=swap">
 <style>
-:root{color-scheme:dark;--ground:#10214a;--deep:#0a1633;--ink:#fff;--soft:#d6deef;--or:#e4bf6e;--gold:linear-gradient(120deg,#cf9f48,#f0d692 48%,#cf9f48);--dark:#10214a;--line:rgba(255,255,255,.3);--r:26px}
+:root{color-scheme:light;--ground:#fff;--deep:#eceff5;--ink:#10214a;--soft:#46536f;--or:#a87718;--gold:linear-gradient(120deg,#cf9f48,#f0d692 48%,#cf9f48);--dark:#10214a;--line:rgba(16,33,74,.18);--r:26px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
@@ -22,29 +22,28 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{c
 .wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
 section.wrap{padding-block:clamp(36px,4.6vw,64px)}
 .lead{color:var(--soft);max-width:60ch;margin-top:14px}
-.glass{background:linear-gradient(140deg,rgba(255,255,255,.24),rgba(255,255,255,.08) 46%,rgba(255,255,255,.13));border:1px solid var(--line);border-radius:var(--r);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 24px 50px -24px rgba(4,9,24,.75);-webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 22px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.14);text-decoration:none;font-weight:600;line-height:1.2;transition:background .2s,transform .2s}
-.btn:hover{background:rgba(255,255,255,.26)}.btn:active{transform:scale(.97)}
+.glass{background:rgba(255,255,255,.92);border:1px solid rgba(184,134,43,.38);border-radius:var(--r);box-shadow:0 22px 44px -28px rgba(16,33,74,.38)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 22px;border-radius:99px;border:1px solid var(--line);background:#fff;text-decoration:none;font-weight:600;line-height:1.2;transition:background .2s,transform .2s}
+.btn:hover{background:#fbf3df}.btn:active{transform:scale(.97)}
 .btn.main{background:var(--gold);border-color:transparent;color:var(--dark)}.btn.main:hover{background:#f0d692}
 .btn svg{width:20px;height:20px;flex:none}
 #back{position:fixed;inset:0;z-index:-1;background:var(--ground)}
-#back i{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .9s}
-#back i.on{opacity:1}
-#back::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(16,33,74,.76),rgba(13,27,62,.88))}
+#sky{display:block;width:100%;height:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div id="back" aria-hidden="true"><i class="on" style="background-image:url(media/bg-3bhk-living.jpg)"></i><i style="background-image:url(media/bg-2bhk-a-living.jpg)"></i><i style="background-image:url(media/bg-2bhk-b-living.jpg)"></i><i style="background-image:url(media/bg-sangbi-living.jpg)"></i></div>
+<div id="back" aria-hidden="true"><canvas id="sky"></canvas></div>
 
 <style>
 header{position:sticky;top:12px;z-index:20;margin-top:12px}
-header .glass,.dock.glass{background:linear-gradient(140deg,rgba(255,255,255,.2),rgba(255,255,255,.05) 60%),rgba(12,26,60,.7)}
+header .glass,.dock.glass{background:#fff}
+.brand svg [fill="#ffffff"]{fill:var(--dark)}.brand svg [stroke="#ffffff"]{stroke:var(--dark)}
 header nav{display:flex;align-items:center;gap:6px;padding:8px 8px 8px 18px;border-radius:99px}
 .brand{display:flex;align-items:center;gap:11px;margin-right:auto;text-decoration:none;font:700 20px/1 Montserrat,Arial,sans-serif;letter-spacing:-.02em;white-space:nowrap;min-height:44px}
 .brand svg{height:46px;width:35px;flex:none}
 header nav>a:not(.brand,.btn){padding:12px 13px;text-decoration:none;font-weight:500;border-radius:99px}
-header nav>a:not(.brand,.btn):hover{background:rgba(255,255,255,.16)}
+header nav>a:not(.brand,.btn):hover{background:#fbf3df}
 @media(max-width:860px){header nav>a:not(.brand,.btn){display:none}}
 </style>
 <header class="wrap"><nav class="glass" aria-label="Main">
@@ -58,11 +57,11 @@ header nav>a:not(.brand,.btn):hover{background:rgba(255,255,255,.16)}
 .hero h1{font-size:clamp(34px,3.9vw,52px)}
 .hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .wins{display:flex;gap:10px;height:clamp(400px,62vh,600px)}
-.win{position:relative;flex:1 1 0;padding:0;border:1px solid rgba(255,255,255,.45);border-radius:999px 999px 24px 24px;overflow:hidden;background:var(--deep);transition:flex-grow .6s cubic-bezier(.3,.9,.3,1),border-radius .6s;box-shadow:0 26px 50px -26px #040918}
+.win{position:relative;flex:1 1 0;padding:0;border:1px solid rgba(184,134,43,.5);border-radius:999px 999px 24px 24px;overflow:hidden;background:var(--deep);transition:flex-grow .6s cubic-bezier(.3,.9,.3,1),border-radius .6s;box-shadow:0 26px 50px -30px rgba(16,33,74,.6)}
 .win img,.win video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .win video{opacity:0;transition:opacity .4s}.win.on video.go{opacity:1}
 .win.on{flex-grow:6.2;border-radius:200px 200px 24px 24px;cursor:default}
-.win span{position:absolute;left:50%;bottom:20px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font-weight:600;font-size:16px;white-space:nowrap;padding:12px 5px;border-radius:99px;background:rgba(10,22,51,.72)}
+.win span{position:absolute;left:50%;bottom:20px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font-weight:600;font-size:16px;white-space:nowrap;padding:12px 5px;border-radius:99px;background:rgba(10,22,51,.76);color:#fff}
 .win.on span{display:none}
 .now{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 12px 12px 20px;margin-top:12px;border-radius:22px}
 .now .btn{white-space:nowrap}.now b{display:block;font-size:19px;line-height:1.25}.now small{font-size:15px;color:var(--soft)}
@@ -85,18 +84,18 @@ header nav>a:not(.brand,.btn):hover{background:rgba(255,255,255,.16)}
 .top{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between}
 .seg{display:flex;padding:5px;border-radius:99px;gap:2px}
 .seg button{min-height:44px;padding:0 18px;border:0;border-radius:99px;background:none;font-weight:600}
-.seg button[aria-pressed=true]{background:#fff;color:var(--dark)}
+.seg button[aria-pressed=true]{background:var(--dark);color:#fff}
 #list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
 .home{padding:12px;display:flex;flex-direction:column}
 .home[hidden]{display:none}
 .pic{position:relative;border:0;padding:0;border-radius:18px;overflow:hidden;background:var(--deep);width:100%;aspect-ratio:5/4}
 .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.pic:hover img{transform:scale(1.04)}
-.pic em{position:absolute;left:12px;top:12px;font-style:normal;font-weight:600;font-size:15px;padding:5px 13px;border-radius:99px;background:rgba(10,22,51,.8)}
+.pic em{position:absolute;left:12px;top:12px;font-style:normal;font-weight:600;font-size:15px;padding:5px 13px;border-radius:99px;background:rgba(10,22,51,.8);color:#fff}
 .pic span{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;font-weight:600;font-size:16px;padding:10px 16px;border-radius:99px;background:var(--gold);color:var(--dark)}
 .pic svg{width:15px;height:15px}
 .rooms{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:thin}
 .rooms button{flex:1 0 84px;border:0;padding:0;background:none;font-size:14px;line-height:1.3;text-align:center;border-radius:12px}
-.rooms img{width:100%;height:62px;object-fit:cover;border-radius:12px;margin-bottom:5px}.rooms button:hover{color:#f0d692}
+.rooms img{width:100%;height:62px;object-fit:cover;border-radius:12px;margin-bottom:5px}.rooms button:hover{color:#855c0e}
 .info{padding:12px 10px 8px;display:flex;flex-direction:column;gap:10px;flex:1}
 .info p{color:var(--soft)}
 .info .foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:auto;padding-top:8px}
@@ -135,7 +134,7 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--or);cursor:
 <style>
 .chk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,56px);align-items:start}
 .chk ul{list-style:none;margin:0;padding:10px clamp(18px,3vw,34px)}
-.chk li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:6px 24px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.chk li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--line)}
 .chk li:last-child{border:0}.chk li b{font-size:19px;line-height:1.3}.chk li span{color:var(--soft)}
 @media(max-width:860px){.chk{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.chk li{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -155,14 +154,14 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--or);cursor:
 .visit form{padding:clamp(20px,3.4vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .visit form>*{grid-column:1/-1}.visit .half{grid-column:span 1}
 .f label{display:block;font-weight:500;margin-bottom:6px}
-.f input,.f select,.f textarea{width:100%;min-height:50px;padding:11px 15px;border-radius:14px;border:1px solid rgba(255,255,255,.45);background:rgba(8,18,44,.6);color:#fff}
-.f textarea{min-height:88px;resize:vertical}.f option{background:#0a1633}.f ::placeholder{color:#b9c4de}
+.f input,.f select,.f textarea{width:100%;min-height:50px;padding:11px 15px;border-radius:14px;border:1px solid rgba(16,33,74,.5);background:#fff;color:var(--ink)}
+.f textarea{min-height:88px;resize:vertical}.f ::placeholder{color:#5d6985}
 .msg{background:#e5f8dc;color:#12261a;border-radius:18px 18px 4px 18px;padding:14px 17px;white-space:pre-line;font-size:16px;overflow-wrap:anywhere}
 .two{display:flex;flex-wrap:wrap;gap:10px}.two .btn{flex:1 1 170px}
 .person{padding:clamp(20px,3.4vw,40px);display:flex;flex-direction:column;gap:6px}
-.person ul{list-style:none;padding:0;margin:20px 0 0}.person li{border-top:1px solid rgba(255,255,255,.25)}
+.person ul{list-style:none;padding:0;margin:20px 0 0}.person li{border-top:1px solid var(--line)}
 .person li a,.person li div{display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;padding:15px 0;text-decoration:none}
-.person li span{color:var(--soft)}.person li b{overflow-wrap:anywhere}.person li a:hover b{color:#f0d692}
+.person li span{color:var(--soft)}.person li b{overflow-wrap:anywhere}.person li a:hover b{color:#855c0e}
 .room{flex:1 1 0;min-height:0;height:0;width:100%;object-fit:cover;object-position:bottom;border-radius:16px;margin-top:14px}
 @media(max-width:860px){.room{display:none}.visit{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.visit .half{grid-column:1/-1}}
 </style>
@@ -193,15 +192,15 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--or);cursor:
 </section>
 
 <style>
-.find{position:relative;background:var(--gold);color:var(--dark);overflow:hidden}
+.find{position:relative;color:var(--dark);overflow:hidden}
 .find .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px;align-items:center;padding-block:clamp(44px,7vw,88px) 0}
 .find address{font-style:normal;font-size:clamp(17px,2vw,21px);line-height:1.5;margin:18px 0 26px}
-.find .btn{border-color:var(--dark);background:none}.find .btn:hover{background:rgba(0,0,0,.1)}.find .btn.main{background:var(--dark);color:#fff}
+.find .btn{border-color:var(--dark);background:#fff}.find .btn:hover{background:rgba(0,0,0,.1)}.find .btn.main{background:var(--dark);color:#fff}
 .find :focus-visible{outline-color:var(--dark)}
 .find svg.pil{width:100%;height:auto;align-self:end}
 .find .tx{padding-bottom:clamp(44px,7vw,88px)}
 @media(max-width:760px){.find .wrap{grid-template-columns:minmax(0,1fr);gap:0}.find .tx{padding-bottom:32px}}
-footer{background:var(--deep)}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding-block:30px;color:var(--soft)}
+footer{background:#fff;border-top:1px solid rgba(184,134,43,.38)}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding-block:30px;color:var(--soft)}
 footer p{flex:1 1 280px;font-size:15px}
 .dock{display:none}
 @media(max-width:860px){.dock{position:fixed;z-index:20;left:12px;right:12px;bottom:12px;display:flex;gap:8px;padding:8px;border-radius:99px}.dock .btn{flex:1;padding:8px;min-height:48px}footer{padding-bottom:84px}header .btn{display:none}}
@@ -210,27 +209,47 @@ footer p{flex:1 1 280px;font-size:15px}
 <div class="tx"><h2>Look for Metro Pillar 53</h2>
 <address id="adr">Plot No. 15, MS Block, Ranaji Enclave,<br>Najafgarh, New Delhi 110043</address>
 <div class="two" style="max-width:420px"><a class="btn main" href="https://www.google.com/maps/search/?api=1&query=Ranaji%20Enclave%20Metro%20Pillar%2053%20Najafgarh%20New%20Delhi%20110043" target="_blank" rel="noopener">Open in Maps</a><button class="btn" id="copyA" type="button">Copy address</button></div></div>
-<svg class="pil" viewBox="0 0 560 420" role="img" aria-label="Drawing of a metro train on a flyover above pillar 53, with a house beside it"><path fill="#c08f3a" d="M0 420V250H80V190H150V270H410V170H500V240H560V420Z"/><path fill="#fff" d="M0 62H350Q400 62 412 116V128H0Z"/><path fill="#2b4a92" d="M20 78H90V104H20ZM106 78H176V104H106ZM192 78H262V104H192ZM278 78H346Q372 80 380 104H278Z"/><path fill="#c08f3a" d="M0 114H412V122H0Z"/><path fill="#10214a" d="M0 130H560V164H0Z"/><path fill="#fff" d="M150 172H410C410 226 340 226 340 280V420H220V280C220 226 150 226 150 172Z"/><path fill="#dbe1ef" d="M310 420V280C310 226 370 226 380 172H410C410 226 340 226 340 280V420Z"/><text x="265" y="352" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="800" font-size="66" fill="#10214a">53</text><path fill="#2b4a92" fill-rule="evenodd" d="M400 420V318L470 262L540 318V420ZM450 420H490V368A20 20 0 0 0 450 368Z"/></svg>
+<svg class="pil" viewBox="0 0 560 420" role="img" aria-label="Drawing of a metro train on a flyover above pillar 53, with a house beside it"><path fill="#f3e6c6" d="M0 420V250H80V190H150V270H410V170H500V240H560V420Z"/><path fill="#e4bf6e" d="M0 62H350Q400 62 412 116V128H0Z"/><path fill="#2b4a92" d="M20 78H90V104H20ZM106 78H176V104H106ZM192 78H262V104H192ZM278 78H346Q372 80 380 104H278Z"/><path fill="#a87718" d="M0 114H412V122H0Z"/><path fill="#10214a" d="M0 130H560V164H0Z"/><path fill="#e4bf6e" d="M150 172H410C410 226 340 226 340 280V420H220V280C220 226 150 226 150 172Z"/><path fill="#cf9f48" d="M310 420V280C310 226 370 226 380 172H410C410 226 340 226 340 280V420Z"/><text x="265" y="352" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="800" font-size="66" fill="#10214a">53</text><path fill="#2b4a92" fill-rule="evenodd" d="M400 420V318L470 262L540 318V420ZM450 420H490V368A20 20 0 0 0 450 368Z"/></svg>
 </div></section>
 </main>
-<footer><div class="wrap"><b class="brand" style="margin:0;color:#fff"><svg viewBox="40 -8 320 420" aria-hidden="true"><path d="M126 136.7V60L164 38V115.8Z" fill="#ffffff"></path><path d="M172 111.4V22L216 -4V104.8L200 96.0Z" fill="#ffffff"></path><path d="M224 109.2V34L262 56V130.1Z" fill="url(#u)"></path><path d="M48 203.6L200 120L352 203.6" fill="none" stroke="url(#u)" stroke-width="17" stroke-linejoin="miter" stroke-linecap="butt"></path><path d="M172 198V340A52 52 0 0 1 68 340V322" fill="none" stroke="#ffffff" stroke-width="34" stroke-linejoin="miter" stroke-linecap="butt"></path><path d="M228 409V215H280A56 56 0 0 1 280 327H228" fill="none" stroke="#ffffff" stroke-width="34" stroke-linejoin="miter" stroke-linecap="butt"></path><path d="M143 204V340A23 23 0 0 1 97 340V322" fill="none" stroke="url(#u)" stroke-width="9" stroke-linejoin="miter" stroke-linecap="butt"></path><path d="M257 298V265L279 245L301 265V298Z" fill="url(#u)"></path></svg>JP Associates</b><p>Prices, sizes and availability change. Confirm the details with us before you decide.</p></div></footer>
+<footer><div class="wrap"><b class="brand" style="margin:0"><svg viewBox="40 -8 320 420" aria-hidden="true"><path d="M126 136.7V60L164 38V115.8Z" fill="#ffffff"></path><path d="M172 111.4V22L216 -4V104.8L200 96.0Z" fill="#ffffff"></path><path d="M224 109.2V34L262 56V130.1Z" fill="url(#u)"></path><path d="M48 203.6L200 120L352 203.6" fill="none" stroke="url(#u)" stroke-width="17" stroke-linejoin="miter" stroke-linecap="butt"></path><path d="M172 198V340A52 52 0 0 1 68 340V322" fill="none" stroke="#ffffff" stroke-width="34" stroke-linejoin="miter" stroke-linecap="butt"></path><path d="M228 409V215H280A56 56 0 0 1 280 327H228" fill="none" stroke="#ffffff" stroke-width="34" stroke-linejoin="miter" stroke-linecap="butt"></path><path d="M143 204V340A23 23 0 0 1 97 340V322" fill="none" stroke="url(#u)" stroke-width="9" stroke-linejoin="miter" stroke-linecap="butt"></path><path d="M257 298V265L279 245L301 265V298Z" fill="url(#u)"></path></svg>JP Associates</b><p>Prices, sizes and availability change. Confirm the details with us before you decide.</p></div></footer>
 <div class="dock glass"><a class="btn" href="tel:+918470023129">Call</a><a class="btn main" href="https://wa.me/918470023129" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="#visit">Visit</a></div>
 
 <style>
-dialog{width:min(960px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;color:#fff;border:1px solid var(--line);border-radius:var(--r);background:rgba(16,33,74,.82);-webkit-backdrop-filter:blur(28px) saturate(150%);backdrop-filter:blur(28px) saturate(150%);overflow:auto}
+dialog{width:min(960px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;color:var(--ink);border:1px solid var(--line);border-radius:var(--r);background:#fff;overflow:auto}
 dialog::backdrop{background:rgba(5,11,28,.7)}
 .tour{display:grid;grid-template-columns:auto minmax(0,1fr)}
 .tour video{height:min(760px,calc(100dvh - 26px));aspect-ratio:9/16;background:#000;object-fit:contain}
 .side{padding:28px;display:flex;flex-direction:column;gap:14px}
 .side ol{list-style:none;padding:0;margin:4px 0;display:flex;flex-wrap:wrap;gap:8px}
-.side ol button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.12)}
-.side ol button.at{background:#fff;color:var(--dark);font-weight:600}
-.shut{position:absolute;right:12px;top:12px;z-index:2;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(10,22,51,.85);font-size:24px;line-height:1}
+.side ol button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:#fff}
+.side ol button.at{background:var(--dark);color:#fff;font-weight:600}
+.shut{position:absolute;right:12px;top:12px;z-index:2;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(10,22,51,.85);color:#fff;font-size:24px;line-height:1}
 .side h3{padding-right:50px;font-size:28px}
 @media(max-width:700px){.tour{grid-template-columns:minmax(0,1fr)}.tour video{width:100%;height:58dvh;aspect-ratio:auto}.side{padding:18px}.side h3{padding:0;font-size:24px}}
 </style>
 <dialog id="dlg" aria-labelledby="dT"><button class="shut" id="shut" type="button" aria-label="Close tour">×</button><div class="tour"><video id="vid" controls playsinline muted preload="metadata"></video><div class="side"><h3 id="dT"></h3><p id="dP" style="color:var(--soft)"></p><b>Jump to a room</b><ol id="dR"></ol><small id="wait" role="status" style="font-size:15px"></small><div class="two" style="margin-top:auto"><a class="btn main" id="dW" target="_blank" rel="noopener">Ask on WhatsApp</a><button class="btn" type="button" id="dV">Plan a visit</button></div></div></div></dialog>
 
+<script>
+/* Gold shooting stars behind the page. gap = seconds between stars: raise it for fewer. */
+{
+const c=document.getElementById('sky'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)'),gap=[.3,.9],R=(a,b)=>a+Math.random()*(b-a);
+let w=0,h=0,stars=[],dust=[],last=0,wait=0,raf=0;
+const add=t=>{const a=R(2.5,2.72),v=R(420,820);stars.push({x:R(.15,1.25)*w,y:R(-.1,.55)*h,dx:Math.cos(a),dy:Math.sin(a),v,len:R(160,340),r:R(2,3.8),t,life:R(1.1,1.9)})};
+const glint=(px,py,r,a)=>{x.globalAlpha=a;x.fillStyle='#c8932c';x.beginPath();x.moveTo(px,py-r*3);x.quadraticCurveTo(px,py,px+r*3,py);x.quadraticCurveTo(px,py,px,py+r*3);x.quadraticCurveTo(px,py,px-r*3,py);x.quadraticCurveTo(px,py,px,py-r*3);x.fill()};
+const draw=()=>{x.clearRect(0,0,w,h);x.lineCap='round';
+for(const s of stars){const a=Math.sin(Math.PI*Math.min(1,s.t/s.life)),tx=s.x-s.dx*s.len,ty=s.y-s.dy*s.len,g=x.createLinearGradient(s.x,s.y,tx,ty);g.addColorStop(0,'rgba(184,128,28,1)');g.addColorStop(.45,'rgba(216,164,60,.7)');g.addColorStop(1,'rgba(240,214,146,0)');x.globalAlpha=a;x.strokeStyle=g;x.lineWidth=s.r;x.beginPath();x.moveTo(s.x,s.y);x.lineTo(tx,ty);x.stroke();glint(s.x,s.y,s.r*1.5,a)}
+for(const d of dust)glint(d.x,d.y,d.r,1-d.t/d.life);x.globalAlpha=1};
+const step=n=>{const dt=Math.min(.05,(n-last)/1000);last=n;wait-=dt;if(wait<0){add(0);wait=R(...gap)*(w<700?1.5:1)}
+for(const s of stars){s.t+=dt;s.x+=s.dx*s.v*dt;s.y+=s.dy*s.v*dt;if(Math.random()<dt*22)dust.push({x:s.x,y:s.y,vx:s.dx*s.v*.12+R(-25,25),vy:R(-10,40),r:R(.8,2),t:0,life:R(.5,1.3)})}
+for(const d of dust){d.t+=dt;d.vy+=45*dt;d.x+=d.vx*dt;d.y+=d.vy*dt}
+stars=stars.filter(s=>s.t<s.life);dust=dust.filter(d=>d.t<d.life);draw();raf=requestAnimationFrame(step)};
+const size=()=>{const p=Math.min(2,devicePixelRatio||1);w=innerWidth;h=innerHeight;c.width=w*p;c.height=h*p;x.setTransform(p,0,0,p,0,0);draw()};
+/* People who turn motion off see a few still stars. */
+const start=()=>{cancelAnimationFrame(raf);stars=[];dust=[];for(let i=0;i<4;i++)add(.5);if(still.matches)draw();else{stars.forEach(s=>s.t=R(0,.4));last=performance.now();raf=requestAnimationFrame(step)}};
+size();start();addEventListener('resize',size);still.addEventListener('change',start);
+}
+</script>
 <script>
 {
 const $=i=>document.getElementById(i),WA='https://wa.me/918470023129?text=',calm=matchMedia('(prefers-reduced-motion:reduce)');
@@ -244,8 +263,8 @@ const still=(h,n)=>`media/${h.id}-${n}.jpg`,main=h=>still(h,'living'),ask=h=>WA+
 const play='<svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 2.5v15l12-7.5z"/></svg>';
 
 $('wins').innerHTML=H.map((h,i)=>`<button type="button" class="win" data-i="${i}" aria-label="Preview ${h.t}"><img src="${still(h,'living')}" alt=""><video muted loop playsinline preload="none" src="media/loop-${h.id}.mp4"></video><span>${h.id==='sangbi'?'SangBi':h.k}</span></button>`).join('');
-let cur=0;const W=[...document.querySelectorAll('.win')],backs=[...document.querySelectorAll('#back i')];
-const pick=i=>{cur=i;W.forEach((w,j)=>{const v=w.querySelector('video'),on=i===j;w.classList.toggle('on',on);w.setAttribute('aria-pressed',on);v.onplaying=()=>v.classList.add('go');if(on&&!calm.matches)v.play().catch(()=>{});else v.pause()});backs.forEach((b,j)=>b.classList.toggle('on',i===j));$('nowT').textContent=H[i].t;$('nowS').textContent=H[i].s};
+let cur=0;const W=[...document.querySelectorAll('.win')];
+const pick=i=>{cur=i;W.forEach((w,j)=>{const v=w.querySelector('video'),on=i===j;w.classList.toggle('on',on);w.setAttribute('aria-pressed',on);v.onplaying=()=>v.classList.add('go');if(on&&!calm.matches)v.play().catch(()=>{});else v.pause()});$('nowT').textContent=H[i].t;$('nowS').textContent=H[i].s};
 W.forEach((w,i)=>w.onclick=()=>pick(i));pick(0);
 const seen=new IntersectionObserver(e=>{const v=W[cur].querySelector('video');if(!e[0].isIntersecting)W.forEach(w=>w.querySelector('video').pause());else if(!calm.matches)v.play().catch(()=>{})});seen.observe($('wins'));
 $('nowB').onclick=()=>open(cur,0);

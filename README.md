@@ -27,4 +27,7 @@ For a home with id `abc`, add these to `media/`:
 
 - `tour-abc.mp4` and `loop-abc.mp4`
 - `abc-living.jpg` and one photo for each other room
-- `bg-abc-living.jpg`, a small blurred photo for the background, plus a matching `<i>` line inside `<div id="back">`
+
+## Change the gold shooting stars
+
+Open `index.html` and find `gap=[.3,.9]`. These are the shortest and longest waits, in seconds, between two stars. Raise them for fewer stars.
